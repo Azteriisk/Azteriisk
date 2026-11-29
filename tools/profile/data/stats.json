@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "year": 2026,
   "created_at": "2020-10-16T07:43:02Z",
   "stars": 24,
-  "forks": 2,
+  "forks": 3,
   "followers": 4,
-  "commits_year": 680,
-  "commits_all": 824,
+  "commits_year": 682,
+  "commits_all": 826,
   "prs": 6,
   "prs_merged": 4,
-  "streak_current": 0,
+  "streak_current": 1,
   "streak_longest": 5,
   "hackathon_wins": 0,
   "languages": {
     "HTML": 26922983,
-    "C++": 6725912,
+    "C++": 6866961,
     "C": 4392804,
     "TypeScript": 3818530,
     "Python": 879806,
@@ -34,13 +34,14 @@
     "PowerShell": 29526,
     "Odin": 11109,
     "GLSL": 9945,
+    "Assembly": 9415,
     "PLpgSQL": 8305,
+    "HLSL": 7380,
     "WGSL": 6564,
+    "Batchfile": 5370,
     "C#": 2563,
     "Makefile": 1446,
-    "Batchfile": 883,
-    "Dockerfile": 166,
-    "Assembly": 64
+    "Dockerfile": 166
   },
   "repo_stars": {
     "Rust-HTTP-Server-Base": 0,
@@ -114,9 +115,10 @@
     "claimshield": 0,
     "CrimsonCoop": 0,
     "CrimsonSwitch": 0,
-    "pdf.azterisk.net": 0
+    "pdf.azterisk.net": 0,
+    "VholumeShaders": 0
   },
   "dev": null,
-  "contributions_year": 796,
-  "contributions_all": 1011
+  "contributions_year": 799,
+  "contributions_all": 1014
 }
