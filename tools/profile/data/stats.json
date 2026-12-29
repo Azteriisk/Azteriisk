@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "year": 2026,
   "created_at": "2020-10-16T07:43:02Z",
   "stars": 24,
@@ -9,7 +9,7 @@
   "commits_all": 836,
   "prs": 6,
   "prs_merged": 4,
-  "streak_current": 1,
+  "streak_current": 0,
   "streak_longest": 5,
   "hackathon_wins": 0,
   "languages": {
@@ -18,7 +18,7 @@
     "C": 4399165,
     "TypeScript": 4177206,
     "Python": 984079,
-    "JavaScript": 779583,
+    "JavaScript": 844735,
     "QML": 625391,
     "CSS": 470421,
     "Rust": 434408,
